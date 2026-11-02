@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-10-26",
+  "updated_at": "2026-11-02",
   "source": "google_scholar",
   "scholar_profile_url": "https://scholar.google.com/citations?user=MMcwTuIAAAAJ",
   "profile": {
-    "total_citations": 100,
+    "total_citations": 103,
     "h_index": 5,
     "i10_index": 4
   },
@@ -13,7 +13,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:WF5omc3nYNoC",
       "citation_id": "MMcwTuIAAAAJ:WF5omc3nYNoC",
       "cites_cluster_id": "9118597870844943979",
-      "cited_by_count": 28,
+      "cited_by_count": 31,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9118597870844943979",
       "citing_works": [
         {
@@ -48,6 +48,10 @@
           "year": 2026,
           "authors": [
             {
+              "name": "E Resta",
+              "scholar_url": null
+            },
+            {
               "name": "O Resta",
               "scholar_url": "https://scholar.google.com/citations?user=IdZSyl8AAAAJ"
             },
@@ -56,8 +60,8 @@
               "scholar_url": "https://scholar.google.com/citations?user=wDBWJEwAAAAJ"
             },
             {
-              "name": "A Costantiello",
-              "scholar_url": "https://scholar.google.com/citations?user=_dk9sToAAAAJ"
+              "name": "A Costantiello …",
+              "scholar_url": null
             }
           ]
         },
@@ -84,6 +88,10 @@
             {
               "name": "A Daiber",
               "scholar_url": "https://scholar.google.com/citations?user=dQ3bfTsAAAAJ"
+            },
+            {
+              "name": "A Schneider",
+              "scholar_url": null
             },
             {
               "name": "J Lelieveld",
@@ -479,6 +487,74 @@
               "scholar_url": null
             }
           ]
+        },
+        {
+          "title": "The 2026 report of the Lancet Countdown on health and climate change: a decade of escalating health harms and a decisive moment for all",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01779-4/abstract",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "M Romanello",
+              "scholar_url": "https://scholar.google.com/citations?user=MKoc12AAAAAJ"
+            },
+            {
+              "name": "M Walawender",
+              "scholar_url": null
+            },
+            {
+              "name": "J Israelsson",
+              "scholar_url": null
+            },
+            {
+              "name": "MM Hasan …",
+              "scholar_url": null
+            }
+          ]
+        },
+        {
+          "title": "Health risks of hot and cold temperatures in people with pre-existing conditions and social disadvantage",
+          "url": "https://www.nature.com/articles/s41467-026-79203-3",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "M Kivimäki",
+              "scholar_url": "https://scholar.google.com/citations?user=NrvVnX4AAAAJ"
+            },
+            {
+              "name": "J Pentti",
+              "scholar_url": null
+            },
+            {
+              "name": "P Frank",
+              "scholar_url": "https://scholar.google.com/citations?user=TOjk1rUAAAAJ"
+            },
+            {
+              "name": "K Nordling …",
+              "scholar_url": null
+            }
+          ]
+        },
+        {
+          "title": "Interacting climatic, environmental, biologic and socio‐economic drivers of the global dengue expansion",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/joim.70174",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "JC Semenza",
+              "scholar_url": null
+            }
+          ]
+        },
+        {
+          "title": "Fordítás: A Lancet „Visszaszámlálás az egészség és éghajlatváltozás kapcsán” 2026-os európai jelentésének vezetői összefoglalója",
+          "url": "https://ojs3.mtak.hu/index.php/MEJ/article/view/22926",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "J Vitrai",
+              "scholar_url": "https://scholar.google.com/citations?user=DQQWl_IAAAAJ"
+            }
+          ]
         }
       ]
     },
@@ -644,10 +720,15 @@
           "title": "한국 양대 정당의 공격적 언어 사용 분석: 2007~ 2023 정당 논평을 중심으로",
           "url": "https://scholar.kyobobook.co.kr/article/detail/4040069498640",
           "year": 2024,
-          "authors": []
+          "authors": [
+            {
+              "name": "박종희， 이기은",
+              "scholar_url": null
+            }
+          ]
         },
         {
-          "title": "L'opposition aux politiques climatiques comme stratégie électorale: La conflictualisation de la compétition partisane sur les enjeux écologiques en France (1981-2024 …",
+          "title": "L'opposition aux politiques climatiques comme stratégie électorale: La conflictualisation de la compétition partisane sur les enjeux écologiques en France (1981-2024 …",
           "url": "https://shs.cairn.info/revue-revue-francaise-de-science-politique-2025-3-page-459",
           "year": 2025,
           "authors": [
@@ -823,14 +904,25 @@
           "authors": [
             {
               "name": "C Erfort",
-              "scholar_url": null
+              "scholar_url": "https://scholar.google.com/citations?user=MMcwTuIAAAAJ"
             },
             {
               "name": "H Klüver",
-              "scholar_url": null
+              "scholar_url": "https://scholar.google.com/citations?user=5Ekplf8AAAAJ"
             },
             {
               "name": "L Stoetzer",
+              "scholar_url": null
+            }
+          ]
+        },
+        {
+          "title": "[C] ¿ Quién marca la agenda? Estudio de la influencia mediática en el discurso parlamentario mediante series temporales y clasificación textual multinivel",
+          "url": null,
+          "year": null,
+          "authors": [
+            {
+              "name": "LP Miguel",
               "scholar_url": null
             }
           ]
@@ -940,7 +1032,16 @@
           "title": "Marketing polityczny w erze cyfrowej: studium przypadku wyborów parlamentarnych 2023",
           "url": "https://wiz.pb.edu.pl/akademia-zarzadzania/wp-content/uploads/sites/3/2025/09/4.7.-Kamil-Paprotny-Katarzyna-Krystyna-Snarska-Marketing-polityczny-w-erze-cyfrowej-studium-przypadku-wyborow-parlamentarnych-2023_with_metadata.pdf",
           "year": 2025,
-          "authors": []
+          "authors": [
+            {
+              "name": "K Paprotny",
+              "scholar_url": null
+            },
+            {
+              "name": "KK Snarska",
+              "scholar_url": null
+            }
+          ]
         },
         {
           "title": "Who Do Parties Target?: Worldwide Evidence on Political Microtargeting",
@@ -1145,8 +1246,8 @@
               "scholar_url": "https://scholar.google.com/citations?user=bgdZRsUAAAAJ"
             },
             {
-              "name": "B Gavurová",
-              "scholar_url": "https://scholar.google.com/citations?user=J72JyYYAAAAJ"
+              "name": "B Gavurová …",
+              "scholar_url": null
             }
           ]
         },
@@ -1262,6 +1363,29 @@
             {
               "name": "J Huttunen",
               "scholar_url": "https://scholar.google.com/citations?user=Sa2YylYAAAAJ"
+            }
+          ]
+        },
+        {
+          "title": "[C] Systematic discrepancies in the delivery of political ads on Facebook and Instagram Supplemental Materials",
+          "url": null,
+          "year": null,
+          "authors": [
+            {
+              "name": "D BÄR",
+              "scholar_url": null
+            },
+            {
+              "name": "F PIERRI",
+              "scholar_url": null
+            },
+            {
+              "name": "GDEF MORALES",
+              "scholar_url": "https://scholar.google.com/citations?user=R0JCEqMAAAAJ"
+            },
+            {
+              "name": "S FEUERRIGEL",
+              "scholar_url": null
             }
           ]
         }
@@ -1418,7 +1542,16 @@
           "title": "Forecasting Election Outcomes: A Bibliometric Analysis",
           "url": "https://www.igi-global.com/chapter/forecasting-election-outcomes/389504",
           "year": 2026,
-          "authors": []
+          "authors": [
+            {
+              "name": "GC Tsiligkaridis",
+              "scholar_url": null
+            },
+            {
+              "name": "IN Mallidis…",
+              "scholar_url": null
+            }
+          ]
         },
         {
           "title": "CLUSTERING-DRIVEN PREDICTION OF LOCAL ELECTION OUTCOMES USING SURVEY DATA AND K-MEANS ALGORITHM",
@@ -1507,7 +1640,7 @@
           ]
         },
         {
-          "title": "An approach for Assessing the Investment Viability of Innovative Power Technologies in Sub-Saharan Africa: A Risk-Based Appraisal of Small Modular Reactors in …",
+          "title": "An approach for Assessing the Investment Viability of Innovative Power Technologies in Sub-Saharan Africa: A Risk-Based Appraisal of Small Modular Reactors in …",
           "url": "http://www.cambridge.org/engage/coe/article-details/69bc208cd1922e37d5a66ffd",
           "year": 2026,
           "authors": [
@@ -1520,8 +1653,16 @@
               "scholar_url": "https://scholar.google.com/citations?user=WBFQvR8AAAAJ"
             },
             {
+              "name": "J Lavie",
+              "scholar_url": null
+            },
+            {
               "name": "N Tan",
               "scholar_url": "https://scholar.google.com/citations?user=0ql1hRYAAAAJ"
+            },
+            {
+              "name": "PE Abiama",
+              "scholar_url": null
             }
           ]
         },
@@ -1554,6 +1695,36 @@
             {
               "name": "L Sattelmayer",
               "scholar_url": "https://scholar.google.com/citations?user=JdLJOOMAAAAJ"
+            }
+          ]
+        },
+        {
+          "title": "PartySOME II: a dataset on parties' issue agendas on social media",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/01402382.2026.2734520",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "M Jan",
+              "scholar_url": "https://scholar.google.com/citations?user=jBlmf-sAAAAJ"
+            },
+            {
+              "name": "L Sattelmayer",
+              "scholar_url": "https://scholar.google.com/citations?user=JdLJOOMAAAAJ"
+            }
+          ]
+        },
+        {
+          "title": "Different signals, same message? Evidence of mainstream accommodation of the radical right on European integration using parliamentary speeches",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/13501763.2026.2734067",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "L Benoit",
+              "scholar_url": null
+            },
+            {
+              "name": "D Amaro",
+              "scholar_url": "https://scholar.google.com/citations?user=XjvFsTUAAAAJ"
             }
           ]
         }
@@ -1602,13 +1773,13 @@
       "count": 5
     },
     {
-      "name": "J Huttunen",
-      "scholar_url": "https://scholar.google.com/citations?user=Sa2YylYAAAAJ",
-      "count": 4
-    },
-    {
       "name": "L Sattelmayer",
       "scholar_url": "https://scholar.google.com/citations?user=JdLJOOMAAAAJ",
+      "count": 5
+    },
+    {
+      "name": "J Huttunen",
+      "scholar_url": "https://scholar.google.com/citations?user=Sa2YylYAAAAJ",
       "count": 4
     },
     {
@@ -1617,13 +1788,23 @@
       "count": 4
     },
     {
-      "name": "J Chen-Xu",
-      "scholar_url": "https://scholar.google.com/citations?user=7VJ_bYUAAAAJ",
+      "name": "M Jan",
+      "scholar_url": "https://scholar.google.com/citations?user=jBlmf-sAAAAJ",
+      "count": 4
+    },
+    {
+      "name": "D BÄR",
+      "scholar_url": "https://scholar.google.com/citations?user=Ywoe3fkAAAAJ",
       "count": 3
     },
     {
-      "name": "M Jan",
-      "scholar_url": "https://scholar.google.com/citations?user=jBlmf-sAAAAJ",
+      "name": "F PIERRI",
+      "scholar_url": "https://scholar.google.com/citations?user=b17WlbMAAAAJ",
+      "count": 3
+    },
+    {
+      "name": "J Chen-Xu",
+      "scholar_url": "https://scholar.google.com/citations?user=7VJ_bYUAAAAJ",
       "count": 3
     },
     {
@@ -1647,18 +1828,8 @@
       "count": 2
     },
     {
-      "name": "D Bär",
-      "scholar_url": "https://scholar.google.com/citations?user=Ywoe3fkAAAAJ",
-      "count": 2
-    },
-    {
       "name": "E Koch",
       "scholar_url": "https://scholar.google.com/citations?user=_u-sNnAAAAAJ",
-      "count": 2
-    },
-    {
-      "name": "F Pierri",
-      "scholar_url": "https://scholar.google.com/citations?user=b17WlbMAAAAJ",
       "count": 2
     },
     {
@@ -1677,8 +1848,23 @@
       "count": 2
     },
     {
+      "name": "GDEF MORALES",
+      "scholar_url": "https://scholar.google.com/citations?user=R0JCEqMAAAAJ",
+      "count": 2
+    },
+    {
       "name": "H Heiliger",
       "scholar_url": "https://scholar.google.com/citations?user=0_-lQNIAAAAJ",
+      "count": 2
+    },
+    {
+      "name": "J Vitrai",
+      "scholar_url": "https://scholar.google.com/citations?user=DQQWl_IAAAAJ",
+      "count": 2
+    },
+    {
+      "name": "JC Semenza",
+      "scholar_url": null,
       "count": 2
     },
     {
@@ -1702,8 +1888,8 @@
       "count": 1
     },
     {
-      "name": "A Costantiello",
-      "scholar_url": "https://scholar.google.com/citations?user=_dk9sToAAAAJ",
+      "name": "A Costantiello …",
+      "scholar_url": null,
       "count": 1
     },
     {
@@ -1752,6 +1938,11 @@
       "count": 1
     },
     {
+      "name": "A Schneider",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
       "name": "A ZUBKOVÁ",
       "scholar_url": null,
       "count": 1
@@ -1777,8 +1968,8 @@
       "count": 1
     },
     {
-      "name": "B Gavurová",
-      "scholar_url": "https://scholar.google.com/citations?user=J72JyYYAAAAJ",
+      "name": "B Gavurová …",
+      "scholar_url": null,
       "count": 1
     },
     {
@@ -1817,6 +2008,11 @@
       "count": 1
     },
     {
+      "name": "D Amaro",
+      "scholar_url": "https://scholar.google.com/citations?user=XjvFsTUAAAAJ",
+      "count": 1
+    },
+    {
       "name": "D Arnoldi",
       "scholar_url": null,
       "count": 1
@@ -1849,6 +2045,11 @@
     {
       "name": "E Casellas",
       "scholar_url": "https://scholar.google.com/citations?user=NEd2njAAAAAJ",
+      "count": 1
+    },
+    {
+      "name": "E Resta",
+      "scholar_url": null,
       "count": 1
     },
     {
@@ -1922,8 +2123,8 @@
       "count": 1
     },
     {
-      "name": "GDEF MORALES",
-      "scholar_url": "https://scholar.google.com/citations?user=R0JCEqMAAAAJ",
+      "name": "GC Tsiligkaridis",
+      "scholar_url": null,
       "count": 1
     },
     {
@@ -1967,6 +2168,21 @@
       "count": 1
     },
     {
+      "name": "IN Mallidis…",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
+      "name": "J Israelsson",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
+      "name": "J Lavie",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
       "name": "J Lelieveld",
       "scholar_url": "https://scholar.google.com/citations?user=ia24XqQAAAAJ",
       "count": 1
@@ -1977,17 +2193,12 @@
       "count": 1
     },
     {
-      "name": "J Rockström…",
+      "name": "J Pentti",
       "scholar_url": null,
       "count": 1
     },
     {
-      "name": "J Vitrai",
-      "scholar_url": "https://scholar.google.com/citations?user=DQQWl_IAAAAJ",
-      "count": 1
-    },
-    {
-      "name": "JC Semenza",
+      "name": "J Rockström…",
       "scholar_url": null,
       "count": 1
     },
@@ -2007,7 +2218,17 @@
       "count": 1
     },
     {
+      "name": "K Nordling …",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
       "name": "K Novikova",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
+      "name": "K Paprotny",
       "scholar_url": null,
       "count": 1
     },
@@ -2022,12 +2243,22 @@
       "count": 1
     },
     {
+      "name": "KK Snarska",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
       "name": "KM Møller",
       "scholar_url": "https://scholar.google.com/citations?user=UhBBFUcAAAAJ",
       "count": 1
     },
     {
       "name": "KS Dapiya",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
+      "name": "L Benoit",
       "scholar_url": null,
       "count": 1
     },
@@ -2072,6 +2303,11 @@
       "count": 1
     },
     {
+      "name": "LP Miguel",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
       "name": "M Blaha",
       "scholar_url": null,
       "count": 1
@@ -2089,6 +2325,11 @@
     {
       "name": "M KUBÁK",
       "scholar_url": "https://scholar.google.com/citations?user=XZVZdYgAAAAJ",
+      "count": 1
+    },
+    {
+      "name": "M Kivimäki",
+      "scholar_url": "https://scholar.google.com/citations?user=NrvVnX4AAAAJ",
       "count": 1
     },
     {
@@ -2117,6 +2358,11 @@
       "count": 1
     },
     {
+      "name": "M Romanello",
+      "scholar_url": "https://scholar.google.com/citations?user=MKoc12AAAAAJ",
+      "count": 1
+    },
+    {
       "name": "M Stede",
       "scholar_url": "https://scholar.google.com/citations?user=I1wvHnIAAAAJ",
       "count": 1
@@ -2128,6 +2374,11 @@
     },
     {
       "name": "M Torres",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
+      "name": "M Walawender",
       "scholar_url": null,
       "count": 1
     },
@@ -2153,6 +2404,11 @@
     },
     {
       "name": "ML Di Pasquale…",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
+      "name": "MM Hasan …",
       "scholar_url": null,
       "count": 1
     },
@@ -2207,6 +2463,11 @@
       "count": 1
     },
     {
+      "name": "P Frank",
+      "scholar_url": "https://scholar.google.com/citations?user=TOjk1rUAAAAJ",
+      "count": 1
+    },
+    {
       "name": "P JACKULIAK …",
       "scholar_url": null,
       "count": 1
@@ -2232,6 +2493,11 @@
       "count": 1
     },
     {
+      "name": "PE Abiama",
+      "scholar_url": null,
+      "count": 1
+    },
+    {
       "name": "R Memminger",
       "scholar_url": "https://scholar.google.com/citations?user=aszaGaoAAAAJ",
       "count": 1
@@ -2239,6 +2505,11 @@
     {
       "name": "R Ulloa",
       "scholar_url": "https://scholar.google.com/citations?user=NKygdwgAAAAJ",
+      "count": 1
+    },
+    {
+      "name": "S FEUERRIGEL",
+      "scholar_url": null,
       "count": 1
     },
     {
@@ -2359,6 +2630,11 @@
     {
       "name": "ZP Dickson",
       "scholar_url": "https://scholar.google.com/citations?user=r72XtswAAAAJ",
+      "count": 1
+    },
+    {
+      "name": "박종희， 이기은",
+      "scholar_url": null,
       "count": 1
     }
   ]
