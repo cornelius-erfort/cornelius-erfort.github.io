@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-11-16",
   "source": "google_scholar",
   "scholar_profile_url": "https://scholar.google.com/citations?user=MMcwTuIAAAAJ",
   "profile": {
-    "total_citations": 105,
+    "total_citations": 109,
     "h_index": 5,
     "i10_index": 4
   },
@@ -13,7 +13,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:WF5omc3nYNoC",
       "citation_id": "MMcwTuIAAAAJ:WF5omc3nYNoC",
       "cites_cluster_id": "9118597870844943979",
-      "cited_by_count": 33,
+      "cited_by_count": 37,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9118597870844943979",
       "citing_works": [
         {
@@ -1755,6 +1755,15 @@
       "scholar_title": "How swing model assumptions shape vote-to-seat predictions",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:ufrVoPGSRksC",
       "citation_id": "MMcwTuIAAAAJ:ufrVoPGSRksC",
+      "cites_cluster_id": null,
+      "cited_by_count": 0,
+      "cited_by_url": null,
+      "citing_works": []
+    },
+    "scholar:MMcwTuIAAAAJ:_FxGoFyzp5QC": {
+      "scholar_title": "Visual presentation raises trust in election polls",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:_FxGoFyzp5QC",
+      "citation_id": "MMcwTuIAAAAJ:_FxGoFyzp5QC",
       "cites_cluster_id": null,
       "cited_by_count": 0,
       "cited_by_url": null,
