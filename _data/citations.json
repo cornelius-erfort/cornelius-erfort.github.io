@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-30",
   "source": "google_scholar",
   "scholar_profile_url": "https://scholar.google.com/citations?user=MMcwTuIAAAAJ",
   "profile": {
-    "total_citations": 111,
-    "h_index": 5,
+    "total_citations": 118,
+    "h_index": 6,
     "i10_index": 4
   },
   "by_publication": {
@@ -13,7 +13,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:WF5omc3nYNoC",
       "citation_id": "MMcwTuIAAAAJ:WF5omc3nYNoC",
       "cites_cluster_id": "9118597870844943979",
-      "cited_by_count": 38,
+      "cited_by_count": 41,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9118597870844943979",
       "citing_works": [
         {
@@ -563,7 +563,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:9yKSN-GCB0IC",
       "citation_id": "MMcwTuIAAAAJ:9yKSN-GCB0IC",
       "cites_cluster_id": "8471948866040535245",
-      "cited_by_count": 25,
+      "cited_by_count": 26,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8471948866040535245",
       "citing_works": [
         {
@@ -934,7 +934,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:UeHWp8X0CEIC",
       "citation_id": "MMcwTuIAAAAJ:UeHWp8X0CEIC",
       "cites_cluster_id": "13181887300357457949",
-      "cited_by_count": 16,
+      "cited_by_count": 17,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13181887300357457949",
       "citing_works": [
         {
@@ -1396,7 +1396,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:IjCSPb-OGe4C",
       "citation_id": "MMcwTuIAAAAJ:IjCSPb-OGe4C",
       "cites_cluster_id": "9031874089557118426",
-      "cited_by_count": 7,
+      "cited_by_count": 8,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9031874089557118426",
       "citing_works": [
         {
@@ -1535,7 +1535,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:zYLM7Y9cAGgC",
       "citation_id": "MMcwTuIAAAAJ:zYLM7Y9cAGgC",
       "cites_cluster_id": "11895116147877479937",
-      "cited_by_count": 5,
+      "cited_by_count": 6,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11895116147877479937",
       "citing_works": [
         {
@@ -1751,10 +1751,10 @@
         }
       ]
     },
-    "09_swing-model-assumptions_jelst_2026": {
-      "scholar_title": "How swing model assumptions shape vote-to-seat predictions",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:ufrVoPGSRksC",
-      "citation_id": "MMcwTuIAAAAJ:ufrVoPGSRksC",
+    "scholar:MMcwTuIAAAAJ:LkGwnXOMwfcC": {
+      "scholar_title": "PARTYPRESS: A Sentence-Level Database of Party Issue Attention using Press Releases from 29 European Democracies from 2010 to 2026",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:LkGwnXOMwfcC",
+      "citation_id": "MMcwTuIAAAAJ:LkGwnXOMwfcC",
       "cites_cluster_id": null,
       "cited_by_count": 0,
       "cited_by_url": null,
@@ -1764,6 +1764,15 @@
       "scholar_title": "Visual presentation raises trust in election polls",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:_FxGoFyzp5QC",
       "citation_id": "MMcwTuIAAAAJ:_FxGoFyzp5QC",
+      "cites_cluster_id": null,
+      "cited_by_count": 0,
+      "cited_by_url": null,
+      "citing_works": []
+    },
+    "09_swing-model-assumptions_jelst_2026": {
+      "scholar_title": "How swing model assumptions shape vote-to-seat predictions",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:ufrVoPGSRksC",
+      "citation_id": "MMcwTuIAAAAJ:ufrVoPGSRksC",
       "cites_cluster_id": null,
       "cited_by_count": 0,
       "cited_by_url": null,
