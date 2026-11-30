@@ -2,5 +2,5 @@
   "date": "2026-12-01",
   "type": "teaching",
   "title": "Workshop: Agents in research, Witten",
-  "body_html": "<p>Giving a workshop on agents in research at <a href=\"https://www.uni-wh.de\" target=\"_blank\" rel=\"noopener\">Witten/Herdecke University</a> on 1 December 2026.</p>"
+  "body_html": "<p>Giving a workshop on agents in research at <a href=\"https://www.uni-wh.de\" target=\"_blank\" rel=\"noopener\">Witten/Herdecke University</a> on 1 December 2026. Slides, prompts, and the worked example are on <a href=\"https://github.com/cornelius-erfort/agents-in-research\" target=\"_blank\" rel=\"noopener\">GitHub</a>.</p>"
 }
