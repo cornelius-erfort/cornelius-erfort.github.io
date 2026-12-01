@@ -1,10 +1,13 @@
 {
   "title": "PARTYPRESS v2: Party Press Releases from Parties in 30 Countries until 2025",
   "authors": "<span class=\"author-name\">Cornelius Erfort</span> and <a href=\"https://z-dickson.github.io/\">Zach Dickson</a>",
-  "description": "<i>Coming soon</i> — 400,000+ press releases from 150+ parties.",
+  "description": "Sentence-level press releases from 29 European democracies, 2010\u20132026.",
   "image": "files/partypress.png",
   "links": [
-    { "label": "Website", "url": "https://partypress.org" }
+    { "label": "Website", "url": "https://partypress.org" },
+    { "label": "Preprint", "url": "https://osf.io/amg9p_v1" },
+    { "label": "Download", "url": "https://partypress.org/download/" },
+    { "label": "GitHub", "url": "https://github.com/partypress-org" }
   ]
 }
 

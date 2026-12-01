@@ -271,9 +271,7 @@
     tbody.innerHTML = '';
     var bp = (basePath || '').replace(/\/$/, '');
     items.forEach(function(d) {
-      var idBase = d.id || 'data-' + (d.title || '').toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '');
       var buttons = [];
-      var contents = [];
       var links = d.links || [];
       var iconLink = null;
       if (links.length) {
@@ -284,13 +282,11 @@
         iconLink = (gh || links[0]).url;
       }
       links.forEach(function(link) {
-        var slug = (link.label || '').toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '');
-        var id = 'data-' + idBase + '-' + slug;
-        buttons.push('<button type="button" class="pub-button" data-toggle-content="' + id + '">' + esc(link.label) + '</button>');
-        contents.push('<div id="' + id + '" class="pub-content"><div class="external-link-content"><a href="' + esc(link.url) + '" target="_blank" rel="noopener">View on ' + esc(link.label) + ' →</a></div></div>');
+        if (!link.url) return;
+        buttons.push('<a class="pub-button" href="' + esc(link.url) + '" target="_blank" rel="noopener">' + esc(link.label || 'Link') + '</a>');
       });
       var desc = d.description ? ' <br>' + d.description : '';
-      var btnsHtml = buttons.length ? '<div class="publication-buttons">' + buttons.join(' ') + '</div>' + contents.join('') : '';
+      var btnsHtml = buttons.length ? '<div class="publication-buttons">' + buttons.join(' ') + '</div>' : '';
       var logoPath = (d.image || d.logo || '').trim();
       var imgSrc = logoPath ? (bp ? bp + '/' + logoPath : '/' + logoPath.replace(/^\//, '')) : '';
       var leftCell;
