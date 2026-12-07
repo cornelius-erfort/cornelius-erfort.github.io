@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "source": "google_scholar",
   "scholar_profile_url": "https://scholar.google.com/citations?user=MMcwTuIAAAAJ",
   "profile": {
-    "total_citations": 118,
+    "total_citations": 124,
     "h_index": 6,
     "i10_index": 4
   },
@@ -13,7 +13,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:WF5omc3nYNoC",
       "citation_id": "MMcwTuIAAAAJ:WF5omc3nYNoC",
       "cites_cluster_id": "9118597870844943979",
-      "cited_by_count": 41,
+      "cited_by_count": 46,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9118597870844943979",
       "citing_works": [
         {
@@ -1609,6 +1609,57 @@
         }
       ]
     },
+    "02_issue-responsiveness_wep_2026": {
+      "scholar_title": "Parties’ issue responsiveness between elections",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:YsMSGLbcyi4C",
+      "citation_id": "MMcwTuIAAAAJ:YsMSGLbcyi4C",
+      "cites_cluster_id": "6273156438861862519",
+      "cited_by_count": 4,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6273156438861862519,3469080524159254101",
+      "citing_works": [
+        {
+          "title": "Issue Competition on Social Media",
+          "url": "https://osf.io/download/x47qr/",
+          "year": null,
+          "authors": [
+            {
+              "name": "L Sattelmayer",
+              "scholar_url": "https://scholar.google.com/citations?user=JdLJOOMAAAAJ"
+            }
+          ]
+        },
+        {
+          "title": "PartySOME II: a dataset on parties' issue agendas on social media",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/01402382.2026.2734520",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "M Jan",
+              "scholar_url": "https://scholar.google.com/citations?user=jBlmf-sAAAAJ"
+            },
+            {
+              "name": "L Sattelmayer",
+              "scholar_url": "https://scholar.google.com/citations?user=JdLJOOMAAAAJ"
+            }
+          ]
+        },
+        {
+          "title": "Different signals, same message? Evidence of mainstream accommodation of the radical right on European integration using parliamentary speeches",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/13501763.2026.2734067",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "L Benoit",
+              "scholar_url": null
+            },
+            {
+              "name": "D Amaro",
+              "scholar_url": "https://scholar.google.com/citations?user=XjvFsTUAAAAJ"
+            }
+          ]
+        }
+      ]
+    },
     "03_buying-voter-support_nuclear_jelst_2025": {
       "scholar_title": "How nuclear power hurts the Greens: Evidence from German nuclear power plants",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:Tyk-4Ss8FVUC",
@@ -1674,57 +1725,6 @@
             {
               "name": "KM Møller",
               "scholar_url": "https://scholar.google.com/citations?user=UhBBFUcAAAAJ"
-            }
-          ]
-        }
-      ]
-    },
-    "02_issue-responsiveness_wep_2026": {
-      "scholar_title": "Parties’ issue responsiveness between elections",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MMcwTuIAAAAJ&pagesize=100&citation_for_view=MMcwTuIAAAAJ:YsMSGLbcyi4C",
-      "citation_id": "MMcwTuIAAAAJ:YsMSGLbcyi4C",
-      "cites_cluster_id": "6273156438861862519",
-      "cited_by_count": 3,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6273156438861862519,3469080524159254101",
-      "citing_works": [
-        {
-          "title": "Issue Competition on Social Media",
-          "url": "https://osf.io/download/x47qr/",
-          "year": null,
-          "authors": [
-            {
-              "name": "L Sattelmayer",
-              "scholar_url": "https://scholar.google.com/citations?user=JdLJOOMAAAAJ"
-            }
-          ]
-        },
-        {
-          "title": "PartySOME II: a dataset on parties' issue agendas on social media",
-          "url": "https://www.tandfonline.com/doi/abs/10.1080/01402382.2026.2734520",
-          "year": 2026,
-          "authors": [
-            {
-              "name": "M Jan",
-              "scholar_url": "https://scholar.google.com/citations?user=jBlmf-sAAAAJ"
-            },
-            {
-              "name": "L Sattelmayer",
-              "scholar_url": "https://scholar.google.com/citations?user=JdLJOOMAAAAJ"
-            }
-          ]
-        },
-        {
-          "title": "Different signals, same message? Evidence of mainstream accommodation of the radical right on European integration using parliamentary speeches",
-          "url": "https://www.tandfonline.com/doi/abs/10.1080/13501763.2026.2734067",
-          "year": 2026,
-          "authors": [
-            {
-              "name": "L Benoit",
-              "scholar_url": null
-            },
-            {
-              "name": "D Amaro",
-              "scholar_url": "https://scholar.google.com/citations?user=XjvFsTUAAAAJ"
             }
           ]
         }
